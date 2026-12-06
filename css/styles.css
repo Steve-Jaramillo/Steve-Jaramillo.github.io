@@ -117,6 +117,7 @@ header {
 
   .nav-links.activo {
     display: flex;
+    z-index: 999;
   }
 
   header {
