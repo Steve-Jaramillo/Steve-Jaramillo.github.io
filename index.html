@@ -82,21 +82,35 @@
 <section id="proyectos">
   <h2>Proyectos</h2>
 
-  <article class="proyecto">
-    <h3>Sistema de Gestión Veterinaria</h3>
-    <p>Automatización del control de atención animal y emisión de recetas médicas.</p>
-    <ul class="proyecto-stack">
-      <li>Python</li>
-      <li>FPDF</li>
-      <li>JWT</li>
-    </ul>
-    <p><strong>Decisión técnica:</strong> uso de JWT para la protección de rutas del sistema y FPDF para automatizar la generación de recetas sin intervención manual.</p>
-    <p class="proyecto-estado">Estado: MVP funcional en local</p>
-    <div class="proyecto-recursos">
-      <!-- Aquí irá una captura o GIF -->
-      <a href="#">Código en GitHub</a>
+  <article class="proyecto-card">
+    <div class="proyecto-imagen">
+        <img src="assets/vetgest-dashboard.png" alt="Captura del Dashboard de VetGest">
     </div>
-  </article>
+    <div class="proyecto-info">
+        <h3>VetGest — Sistema Clínico Full-Stack</h3>
+        <p>Sistema de gestión veterinaria diseñado para optimizar la operación clínica. Implementa autenticación con roles, registro atómico de pacientes y control de inventario con alertas automáticas.</p>
+        
+        <div class="chips-stack">
+            <span class="chip">React</span>
+            <span class="chip">TypeScript</span>
+            <span class="chip">FastAPI</span>
+            <span class="chip">PostgreSQL</span>
+        </div>
+
+        <div class="proyecto-decision">
+            <strong>Decisión técnica:</strong> Implementación de Clean Architecture y transacciones atómicas en PostgreSQL para evitar descuadres de stock en la emisión de recetas.
+        </div>
+
+        <div class="proyecto-estado">
+            <span class="badge-live">🟢 Desplegado en Producción</span>
+        </div>
+
+        <div class="proyecto-enlaces">
+            <a href="https://vetgest-ebon.vercel.app" target="_blank" class="btn-primario">Ver Demo en Vivo</a>
+            <a href="https://github.com/Steve-Jaramillo/vetgest" target="_blank" class="btn-secundario">Ver Código</a>
+        </div>
+    </div>
+</article>
 
   <article class="proyecto">
     <h3>Plataforma de Trámites de Tesorería</h3>
