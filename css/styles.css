@@ -212,6 +212,7 @@ header {
   max-width: 700px;
   margin: 0 auto;
   padding: var(--espacio-lg) var(--espacio-md);
+  scroll-margin-top: 100px;
 }
 
 #sobre-mi h2 {
@@ -236,6 +237,7 @@ header {
   max-width: 900px;
   margin: 0 auto;
   padding: var(--espacio-lg) var(--espacio-md);
+  scroll-margin-top: 100px;
 }
 
 #stack h2 {
@@ -280,6 +282,7 @@ header {
   max-width: 1000px;
   margin: 0 auto;
   padding: var(--espacio-lg) var(--espacio-md);
+  scroll-margin-top: 100px;
 }
 
 #proyectos h2 {
@@ -364,6 +367,10 @@ footer {
   background-color: var(--color-texto);
   padding: var(--espacio-lg) var(--espacio-md) var(--espacio-md);
   text-align: center;
+}
+
+#contacto {
+  scroll-margin-top: 100px;
 }
 
 #contacto h2 {
